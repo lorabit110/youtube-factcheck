@@ -1,0 +1,28 @@
+# config.yaml
+
+# LLM Backend
+llm:
+  provider: claude-code  # claude-code, claude-api, openai, ollama
+  # api_key: sk-...  # Only needed for API providers
+  # ollama_model: llama3.1:70b  # Only for Ollama
+
+# Analysis settings
+analysis:
+  max_issues_per_video: 10
+  output_language: en  # en, zh, source
+  verify_claims: true
+  days_back: 7
+
+# Output settings
+output:
+  format: html  # html, email, both
+  html_path: report.html
+  open_browser: true
+
+# Email (optional, for automation)
+email:
+  enabled: false
+  provider: sendgrid  # sendgrid, smtp
+  sendgrid_api_key: ""
+  from_address: ""
+  to_address: ""

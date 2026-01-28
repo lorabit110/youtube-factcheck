@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.youtube_token
+client_secrets.json
+config.yaml
+report.html
+.pytest_cache/
